@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopVerse | Online Store</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="/" class="logo">Shop<span>Verse.</span></a>
+
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#cart">My Cart</a>
+        </nav>
+
+        <a href="#cart" class="cart-button">
+            🛒 Cart <span id="cart-count">0</span>
+        </a>
+    </header>
+
+    <section class="hero">
+        <div>
+            <span class="tag">WELCOME TO SHOPVERSE</span>
+            <h1>Discover Your<br>Next Favorite Thing.</h1>
+            <p>Explore amazing products at great prices.</p>
+            <a href="#products" class="primary-button">Shop Now →</a>
+        </div>
+
+        <div class="hero-art">🛍️</div>
+    </section>
+
+    <main>
+        <section id="products">
+            <div class="section-heading">
+                <div>
+                    <h2>Our Products</h2>
+                    <p>Explore our latest collection.</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="Search products..."
+                >
+            </div>
+
+            <div id="product-list" class="products">
+                <p>Loading products...</p>
+            </div>
+        </section>
+
+        <section id="cart" class="cart-section">
+            <h2>🛒 Shopping Cart</h2>
+
+            <div id="cart-items">
+                <p>Your cart is empty.</p>
+            </div>
+
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <strong>$<span id="total">0</span></strong>
+            </div>
+
+            <button id="checkout" class="primary-button">
+                Complete Demo Order
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ShopVerse. Built with Python & JavaScript.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
